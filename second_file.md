@@ -3,7 +3,7 @@ The Second File...
 **I am in seventh college**
 # My favorite color is green
 ## The sky is blue
-[Link] ((http://a.com))
+[Link] (http://a.com)
 ![Image] (http://url/a.png)
 > Blockquote
 > How are you doing on this fine day

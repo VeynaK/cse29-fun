@@ -4,7 +4,7 @@ The Second File...
 # My favorite color is green
 ## The sky is blue
 [Link](https://commonmark.org/)
-![Image](https://en.wikipedia.org/wiki/Image)
+![Cat](https://images.pexels.com/photos/45201/kitty-cat-kitten-pet-45201.jpeg)
 > Blockquote
 > How are you doing on this fine day
 >

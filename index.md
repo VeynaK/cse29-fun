@@ -4,3 +4,4 @@ Something fun ----------
 - [x] Opened this file
 - [x] Looked busy
 - [ ] Actually did something
+[Visit my second page](./second_file.html)
